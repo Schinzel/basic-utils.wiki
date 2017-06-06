@@ -1,1 +1,50 @@
 Welcome to the basic-utils wiki!
+
+## Features added for next release
+- Removed Apache Commons dependency. Now only depends on Guava, JSON ordered and Lombok. 
+- Str
+    - Added method plnWithPrefix.
+    - Added methods castToInt, castToLong, castToUtf8Bytes
+- Thrower
+    - Removed the more verbose error message. 
+    - Added method throwIfNull
+
+## 1.19
+- Added Str.ifTrue(cond) and Str.endIf()
+- State and SubString toString returns the same as getString
+
+## 1.18
+- SubStringer
+    - Renamed to SubString
+    - Rewritten with immutable design
+- Thrower
+    - More distinct methods names when working with variables. All methods validating variables 
+    are named throwIfVar[...], e.g. throwIfVarEmpty
+    - added throwIf[True/false] with a chained message method. 
+- Timekeeper
+    - Added method toStr
+   
+
+## 1.17
+- Checker now has isNotEmpty methods. 
+- MapBuilder removed. Use Guava ImmutableMap.Builder instead.
+- State
+    - Property builders added
+    - Properties optionally has units
+- Str
+    - Create constructor accepts string argument
+    - Added windows line break white space
+- SubStringer
+    - Added method contains
+    - Moved to its own package
+    - Now supports finding a specific occurrence of a delimiter
+    - Clearer method names
+- Timekeeper output has units
+## 1.16
+- StateBuilder handles null values without throwing errors.
+- State has a public getStr
+## 1.15
+- MiscUtil renamed to Sandman
+- Sandman.snooze renamed to snoozeMillis
+- Ratio added
+
