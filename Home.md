@@ -3,7 +3,7 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Removed Apache Commons dependency. Now only depends on Guava, JSON ordered and Lombok. 
 - Str
-    - Added method `plnWithPrefix`.
+    - Added method plnWithPrefix.
     - Added methods castToInt, castToLong, castToUtf8Bytes
 - Thrower
     - Removed the more verbose error message. 
