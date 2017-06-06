@@ -15,6 +15,7 @@ _2017-06-03_
 - State and SubString toString returns the same as getString
 
 ## 1.18
+_2017-05-09_
 - SubStringer
     - Renamed to SubString
     - Rewritten with immutable design
@@ -27,6 +28,7 @@ _2017-06-03_
    
 
 ## 1.17
+_2017-04-23_
 - Checker now has isNotEmpty methods. 
 - MapBuilder removed. Use Guava ImmutableMap.Builder instead.
 - State
