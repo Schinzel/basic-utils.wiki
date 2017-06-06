@@ -43,10 +43,14 @@ _2017-04-23_
     - Now supports finding a specific occurrence of a delimiter
     - Clearer method names
 - Timekeeper output has units
+
 ## 1.16
+_2017-03-24_
 - StateBuilder handles null values without throwing errors.
 - State has a public getStr
+
 ## 1.15
+_2017-03-10_
 - MiscUtil renamed to Sandman
 - Sandman.snooze renamed to snoozeMillis
 - Ratio added
