@@ -1,0 +1,1 @@
+A simple cache with hits statistics for unit tests.
