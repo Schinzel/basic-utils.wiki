@@ -36,9 +36,7 @@ MyValue myVal = mySet.get("A");
 **Fail fast**
 Do a *has* check before instead of a null check after. 
 It has the prevents the annoying null-pointer exception. 
-Should the *has* check be forgotten, the error message is helpful:
 
-*No value with argument key in collection. Class:'KeyValues' Method:'get' Props:{key:'apa' collectionName:'My nice values'}*
 ```java
 MyValue category = mySet.has("C")
     ? mySet.get("C")
