@@ -10,6 +10,7 @@ Welcome to the basic-utils wiki!
     - Added method throwIfNull
 
 ## 1.19
+_2017-06-03_
 - Added Str.ifTrue(cond) and Str.endIf()
 - State and SubString toString returns the same as getString
 
