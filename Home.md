@@ -2,6 +2,7 @@ Welcome to the basic-utils wiki!
 
 ## Features added for next release
 - Removed Apache Commons dependency. Now only depends on Guava, JSON ordered and Lombok. 
+- Replaced Hamcrest with jAssert
 - Str
     - Added method plnWithPrefix.
     - Added methods castToInt, castToLong, castToUtf8Bytes
