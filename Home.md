@@ -9,6 +9,7 @@ Welcome to the basic-utils wiki!
 - Thrower
     - Removed the more verbose error message. 
     - Added method throwIfNull
+- UTF8 handles null arguments gracefully
 
 ## 1.19
 _2017-06-03_
