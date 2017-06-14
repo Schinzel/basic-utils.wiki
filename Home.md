@@ -1,6 +1,8 @@
 Welcome to the basic-utils wiki!
-
 ## Features added for next release
+- Nothing yet
+
+## 1.20
 - Removed Apache Commons dependency. Now only depends on Guava, JSON ordered and Lombok. 
 - Replaced Hamcrest with jAssert
 - Str
