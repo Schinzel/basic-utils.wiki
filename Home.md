@@ -1,6 +1,9 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
+- Crypto added. Features
+    - Password protection
+    - Encryption
+    - Protection of PII
 
 ## 1.20
 - Removed Apache Commons dependency. Now only depends on Guava, JSON ordered and Lombok. 
