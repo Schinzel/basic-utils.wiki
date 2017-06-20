@@ -1,6 +1,9 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Crypto added. Features
+- Nothing yet
+
+## 1.21
+- Crypto added. Features:
     - Password protection
     - Encryption
     - Protection of PII
