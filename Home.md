@@ -2,16 +2,19 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Nothing yet
 
-## Features added for next release
+## 1.22
+_2017-06-22_
 - Renamed Aes256 to more descriptive Aes256Gcm
 
 ## 1.21
+_2017-06-22_
 - Crypto added. Features:
     - Password protection
     - Encryption
     - Protection of PII
 
 ## 1.20
+_2017-06-15_
 - Removed Apache Commons dependency. Now only depends on Guava, JSON ordered and Lombok. 
 - Replaced Hamcrest with jAssert
 - Str
