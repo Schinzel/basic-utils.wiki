@@ -14,7 +14,7 @@ _2017-06-22_
     - Protection of PII
 
 ## 1.20
-_2017-06-15_
+_2017-06-14_
 - Removed Apache Commons dependency. Now only depends on Guava, JSON ordered and Lombok. 
 - Replaced Hamcrest with jAssert
 - Str
