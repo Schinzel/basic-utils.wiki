@@ -53,7 +53,7 @@ Allegedly US agencies like NSA use AES-256 for documents labeled Top Secret.
 
 
 ```java
-Aes256 aes = new Aes256("0123456789abcdef0123456789abcdef");
+Aes256Gcm aes = new Aes256Gcm("0123456789abcdef0123456789abcdef");
 String encrypted1 = aes.encrypt("This is a string");
 String encrypted2 = aes.encrypt("This is a string");
 System.out.println("Encrypted 1: " + encrypted1);
