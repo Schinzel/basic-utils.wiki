@@ -1,6 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
+- Renamed Aes256 to more descriptive Aes256Gcm
 
 ## 1.21
 - Crypto added. Features:
