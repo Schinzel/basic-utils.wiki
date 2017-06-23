@@ -1,6 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
+- Removed JsonOrdered. Replaced with JSONObject constructor that takes a map as argument. 
 
 ## 1.22
 _2017-06-22_
