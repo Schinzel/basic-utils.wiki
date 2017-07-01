@@ -1,7 +1,7 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
-
+- Str
+    - writeToTempFile appendToFile
 ## 1.23
 _2017-06-23_
 - Removed JsonOrdered. Replaced with JSONObject constructor that takes a map as argument. 
