@@ -1,5 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- ConfigVar - For loading (Heroku) config variables.
 - Str
     - writeToTempFile
     - appendToFile
