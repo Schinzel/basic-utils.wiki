@@ -1,6 +1,7 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
+- 'Aes256Gcm.create'
+
 ## 1.24
 _2017-07-02_
 - ConfigVar - For loading (Heroku) config variables.
