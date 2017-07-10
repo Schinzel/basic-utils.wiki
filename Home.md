@@ -1,6 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Aes256Gcm.create(key) added
+- Nothing yet
 
 ## 1.24
 _2017-07-02_
