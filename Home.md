@@ -1,6 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
+- Renamed KeyValues And IValueKey to NamedValues and INamedValue
 
 ## 1.24
 _2017-07-02_
