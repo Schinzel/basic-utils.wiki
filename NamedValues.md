@@ -2,7 +2,7 @@ A collection that stores values and each value has a unique name.
  
 Often values stored in maps know their key used to store them, or it would help debugging if they did. 
 If so, data is stored in two places, which is a notorious source for bugs. The code is less verbose and clear. 
-It is not always clear what the map-key is making the code harder to understand. 
+It is not always clear what the map key is making the code harder to understand. 
 
 ```java
 Instead of
