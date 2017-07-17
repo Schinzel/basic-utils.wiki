@@ -13,12 +13,11 @@ map.put(fund1.getId(), fund1)
 map.put(fund2.getId(), fund2)
 
 We have
-values.add(fund1)
-values.add(fund2)
+values.add(fund1).add(fund2)
 ```
 
 
-Offers fail-fast, *addAndGet*, wildcard lookups and other handy features. 
+Offers `addAndGet`, wildcard lookups and other handy features. 
 ```java
 class MyValue implements INamedValue {
     final String name;
