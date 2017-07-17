@@ -2,8 +2,8 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Nothing yet
 - Str
-    - Renamed `Str,a(int/float/double/long)` to `Str.af` (as in append and format). 
-    - Added method for `Str,a(int/float/double/long/boolean)` for appending without formatting. 
+    - Renamed method `a(int/float/double/long)` to `af` (as in append and format). 
+    - Added method for `a(int/float/double/long/boolean)` for appending without formatting. 
 
 ## 1.25
 _2017-07-12_
