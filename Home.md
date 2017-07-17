@@ -13,8 +13,8 @@ _2017-07-12_
 _2017-07-02_
 - ConfigVar - For loading (Heroku) config variables.
 - Str
-    - writeToTempFile
-    - appendToFile
+    - `writeToTempFile`
+    - `appendToFile`
 ## 1.23
 _2017-06-23_
 - Removed JsonOrdered. Replaced with JSONObject constructor that takes a map as argument. 
