@@ -5,7 +5,7 @@ The problems NamedValues aim to solve:
     - know the key used to store them, then the data is stored in two places which is a notorious source of bugs.
     - do not know the key used to store them, then the code can be more difficult than necessary to debug.
 - A personal preference is that I have an adverse reaction to null checks in code. As such, this collection is fail-fast rather than to require null checks.
-- The adding value to and reading values from a map, has a lot of boiler plate code. 
+- The adding value to and reading values from a map, has a lot of boilerplate code. 
 
 ```java
 Instead of
