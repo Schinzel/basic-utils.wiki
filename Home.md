@@ -2,12 +2,12 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Nothing yet
 - Str
-    - Renamed method `a(int/float/double/long)` to `af` (as in append and format). 
-    - Added method for `a(int/float/double/long/boolean)` for appending without formatting. 
+    - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
+    - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
 
 ## 1.25
 _2017-07-12_
-- Renamed KeyValues And IValueKey to NamedValues and INamedValue
+- Renamed `KeyValues` And `IValueKey` to `NamedValues` and `INamedValue`
 
 ## 1.24
 _2017-07-02_
