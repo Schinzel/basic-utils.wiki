@@ -1,8 +1,11 @@
 A collection that stores values and each value has a unique name.
  
-Often values stored in maps know their key used to store them, or it would help debugging if they did. 
-If so, data is stored in two places, which is a notorious source for bugs. The code is less verbose and clear. 
-It is not always clear what the map key is making the code harder to understand. 
+The problems NamedValues aim to solve:
+- If the values stored in a map:
+    - know the key used to store them, then the data is stored in two places which is a notorious source of bugs.
+    - do not know the key used to store them, then the code can be more difficult than necessary to debug.
+- A personal preference is that I have an adverse reaction to null checks in code. As such, this collection is fail-fast rather than to require null checks.
+- The adding value to and reading values from a map, has a lot of boiler plate code. 
 
 ```java
 Instead of
