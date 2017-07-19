@@ -1,5 +1,8 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- EmptyObjects removed. Instead use:
+    - Java's own Collections.emptyList/Map
+    - StringUtils.EMPTY
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
