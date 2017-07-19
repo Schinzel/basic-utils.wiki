@@ -1,8 +1,10 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- Checker
+    - `is[Not]EmptyVarArgs(T...)` changed to `is[Not]EmptyVarArgs(String...)` as it is hard to avoid compiler and lint warnings when combining generics and varargs.
 - EmptyObjects removed. Instead use:
-    - Java's own Collections.emptyList/Map
-    - StringUtils.EMPTY
+    - Java's own `Collections.emptyList/Map`
+    - `StringUtils.EMPTY`
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
