@@ -5,6 +5,7 @@ Welcome to the basic-utils wiki!
 - EmptyObjects removed. Instead use:
     - Java's own `Collections.emptyList/Map`
     - Apache Commons `StringUtils.EMPTY`
+- State uses LinkedHashMaps instead of HashMaps as to preserve insertion order. 
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
