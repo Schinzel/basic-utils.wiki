@@ -11,9 +11,10 @@ Welcome to the basic-utils wiki!
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
 - SubString
-    - Method `startOccurrence` renamed to `startDelimiterOccurrence`
-    - Method `endOccurrence` renamed to `endDelimiterOccurrence`
-    - Can now find last occurrence of start or end delimiter
+    - Removed builder methods for setting start and end occurrence. 
+    - Methods `startDelimiter` and `endDelimiter` has a second optional argument for setting occurrence. 
+    - Occurrence is now set with enum for clearer code.
+    - Can now find last occurrence of start or end delimiter.
 
 ## 1.25
 _2017-07-12_
