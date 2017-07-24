@@ -5,6 +5,7 @@ Welcome to the basic-utils wiki!
 - EmptyObjects removed. Instead use:
     - Java's own `Collections.emptyList/Map`
     - Apache Commons `StringUtils.EMPTY`
+- Ratio removed. Use Apache commons [BigFraction](http://commons.apache.org/proper/commons-math/userguide/fraction.html) instead
 - State uses LinkedHashMaps instead of HashMaps as to preserve insertion order. 
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
