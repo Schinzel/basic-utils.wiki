@@ -10,6 +10,10 @@ Welcome to the basic-utils wiki!
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
+- SubString
+    - Method `startOccurrence` renamed to `startDelimiterOccurrence`
+    - Method `endOccurrence` renamed to `endDelimiterOccurrence`
+    - Can now find last occurrence of start or end delimiter
 
 ## 1.25
 _2017-07-12_
