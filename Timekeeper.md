@@ -29,9 +29,10 @@ for (int i = 0; i < 5; i++) {
 timekeeper.stopAndStartLap("C");
 //Some code runs here that will be measured as lap C
 Sandman.snoozeMillis(10);
+//Stop current lap, i.e. lap C
 timekeeper.stopLap();
-//Stop the whole timekeeper
-timekeeper.getResults().pln();
+//Get results and render
+timekeeper.getResults().getStr().pln();
 ```
 
 Sample output of above. Results also available as JSON.
