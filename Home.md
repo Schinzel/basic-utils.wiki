@@ -1,5 +1,9 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- Nothing yet
+
+## 1.26
+_2017-07-12_
 - Checker
     - `is[Not]EmptyVarArgs(T...)` changed to `is[Not]EmptyVarArgs(String...)` as it is hard to avoid compiler and lint warnings when combining generics and varargs.
 - EmptyObjects removed. Instead use:
