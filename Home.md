@@ -10,7 +10,9 @@ _2017-07-12_
     - Java's own `Collections.emptyList/Map`
     - Apache Commons `StringUtils.EMPTY`
 - Ratio removed. Use Apache commons [BigFraction](http://commons.apache.org/proper/commons-math/userguide/fraction.html) instead
-- State uses LinkedHashMaps instead of HashMaps as to preserve insertion order. 
+- State
+    - Uses LinkedHashMaps instead of HashMaps as to preserve insertion order.
+    - StateBuilder got methods `ifTrue` and `endIf` for conditional adding.
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
