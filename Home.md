@@ -24,7 +24,7 @@ _2017-07-12_
 - Timekeeper
     - Removed method `stop` for easier use. Is automatic when using `getResults`.
     - New method `stopAndStartLap` for more concise code. 
-    - New method `getResults` and `getResultsAsJson` for getting time measurement tree. 
+    - New method `getResults` for getting time measurement tree. 
 
 ## 1.25
 _2017-07-12_
