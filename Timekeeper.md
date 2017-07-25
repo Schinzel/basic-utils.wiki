@@ -8,32 +8,30 @@ Finding bottlenecks often involves drilling further and further down in the code
 * Number of times this block of code was hit
 
 ```java
-//Get the timekeeper. There is also a create method if one does not want
-//to use a singleton.
+//Get the timekeeper. There is also a create method if one does not want to use a singleton.
 Timekeeper timekeeper = Timekeeper.getSingleton();
 timekeeper.startLap("A");
 //Some code runs here that will be measured as lap A
-timekeeper.stopLap();
-timekeeper.startLap("B");
+Sandman.snoozeMillis(5);
+timekeeper.stopAndStartLap("B");
 for (int i = 0; i < 10; i++) {
 	//Start lab B1. As lap B is running, B1 will be a sub-lap to B.
 	timekeeper.startLap("B1");
-	MiscUtil.snooze(1);
+	Sandman.snoozeMillis(1);
 	timekeeper.stopLap();
 }
 for (int i = 0; i < 5; i++) {
 	//Start lab B2. As lap B is running, B2 will be a sub-lap to B.
 	timekeeper.startLap("B2");
-	MiscUtil.snooze(20);
+	Sandman.snoozeMillis(20);
 	timekeeper.stopLap();
 }
-timekeeper.stopLap();
-timekeeper.startLap("C");
+timekeeper.stopAndStartLap("C");
 //Some code runs here that will be measured as lap C
-MiscUtil.snooze(10);
+Sandman.snoozeMillis(10);
 timekeeper.stopLap();
-//Stop the whole stopwatch
-timekeeper.stop();
+//Stop the whole timekeeper
+timekeeper.getResults().pln();
 ```
 
 Sample output of above. Results also available as JSON.
