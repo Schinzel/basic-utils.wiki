@@ -12,7 +12,7 @@ _2017-07-12_
 - Ratio removed. Use Apache commons [BigFraction](http://commons.apache.org/proper/commons-math/userguide/fraction.html) instead
 - State
     - Uses LinkedHashMaps instead of HashMaps as to preserve insertion order.
-    - StateBuilder got methods `ifTrue` and `endIf` for conditional adding.
+    - StateBuilder has new methods `ifTrue` and `endIf` for conditional adding of properties.
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
