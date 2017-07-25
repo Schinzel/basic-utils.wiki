@@ -15,6 +15,10 @@ Welcome to the basic-utils wiki!
     - Methods `startDelimiter` and `endDelimiter` has a second optional argument for setting occurrence. 
     - Occurrence is now set with enum for clearer code.
     - Can now find last occurrence of start or end delimiter.
+- Timekeeper
+    - Removed method `stop` for easier use. Is automatic when using `getResults`.
+    - New method `stopAndStartLap` for more concise code. 
+    - New method `getResults` and `getResultsAsJson` for getting time measurement tree. 
 
 ## 1.25
 _2017-07-12_
