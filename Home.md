@@ -13,6 +13,7 @@ _2017-07-12_
 - State
     - Uses LinkedHashMaps instead of HashMaps as to preserve insertion order.
     - StateBuilder has new methods `ifTrue` and `endIf` for conditional adding of properties.
+    - StateBuilder new method `addChildren(NamedValues)` for more concise syntax.
 - Str
     - Renamed methods `a(int/float/double/long)` to `af` (as in append and format). 
     - Added methods for `a(int/float/double/long/boolean)` for appending without formatting. 
