@@ -8,7 +8,8 @@ _2017-07-12_
     - `is[Not]EmptyVarArgs(T...)` changed to `is[Not]EmptyVarArgs(String...)` as it is hard to avoid compiler and lint warnings when combining generics and varargs.
 - EmptyObjects removed. Instead use:
     - Java's own `Collections.emptyList/Map`
-    - Apache Commons `StringUtils.EMPTY`
+    - Apache Commons Lang `StringUtils.EMPTY`
+    - Apache Commons Lang `ArrayUtils.EMPTY_STRING_ARRAY`
 - Ratio removed. Use Apache commons [BigFraction](http://commons.apache.org/proper/commons-math/userguide/fraction.html) instead
 - State
     - Uses LinkedHashMaps instead of HashMaps as to preserve insertion order.
