@@ -2,6 +2,10 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Nothing yet
 
+## 1.27
+_2017-08-08_
+- Random: Bug fix: negative values for random int should be allowed. 
+
 ## 1.26
 _2017-07-12_
 - Checker
