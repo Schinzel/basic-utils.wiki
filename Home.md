@@ -2,6 +2,7 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Trower
     - Remove method `throwIfTrue(boolean expression, String message, String... keyValues)`
+    - All `throwIfVar[...]`-methods now return the value to check.
 
 ## 1.27
 _2017-08-08_
