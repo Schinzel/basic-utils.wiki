@@ -1,4 +1,4 @@
-A collection that stores values and each value has a unique name.
+A collection that stores values and the values know their keys.
  
 The problems ValuesWithKeys aim to solve:
 - If the values stored in a map:
