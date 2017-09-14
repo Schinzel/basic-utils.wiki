@@ -1,6 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- ValuesWithKeys and IValueWithKey are the new names instead of NamedValues and INamedValue.
+- `ValuesWithKeys` and `IValueWithKey` are the new names instead of `NamedValues` and `INamedValue`.
 - Trower
     - Remove method `throwIfTrue(boolean expression, String message, String... keyValues)`
     - All `throwIfVar[...]`-methods now return the value to check.
