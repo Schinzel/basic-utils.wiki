@@ -1,12 +1,13 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- ValuesWithKeys and IValueWithKey are the new names instead of NamedValues and INamedValue.
 - Trower
     - Remove method `throwIfTrue(boolean expression, String message, String... keyValues)`
     - All `throwIfVar[...]`-methods now return the value to check.
 
 ## 1.27
 _2017-08-08_
-- Random: Bug fix: negative values for random int should be allowed. 
+- RandomUtil: Bug fix: negative values for random int should be allowed. 
 
 ## 1.26
 _2017-07-12_
