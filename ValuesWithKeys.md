@@ -36,6 +36,7 @@ MyValue myVal = myCollection.get("A");
 ```
 
 **Fail fast**
+
 Do a `has` check before instead of a null check after. 
 Prevents annoying null-pointer exceptions. 
 
