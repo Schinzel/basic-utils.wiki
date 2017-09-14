@@ -40,7 +40,7 @@ Do a `has` check before instead of a null check after.
 Prevents annoying null-pointer exceptions. 
 
 ```java
-MyValue category = myCollection.has("C")
+MyValue value = myCollection.has("C")
     ? myCollection.get("C")
     : myCollection.addAndGet(new MyValue("C"));
 ```
