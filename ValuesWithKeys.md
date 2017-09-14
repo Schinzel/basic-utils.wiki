@@ -20,7 +20,7 @@ values.add(fund1).add(fund2)
 Offers `addAndGet`, wildcard lookups and other handy features. 
 ```java
 class MyValue implements IValueWithKey {
-    final String name;
+    final String key;
     MyValue(String key){ 
         this.key = key;
     }
@@ -36,7 +36,7 @@ MyValue myVal = myCollection.get("A");
 ```
 
 **Fail fast**
-Do a *has* check before instead of a null check after. 
+Do a `has` check before instead of a null check after. 
 Prevents annoying null-pointer exceptions. 
 
 ```java
