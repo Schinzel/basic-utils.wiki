@@ -2,10 +2,15 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Nothing yet
 
+## 1.29
+_2017-09-15_
+- RandomUtil: Greatly improved performance of `nextInt(min, max)`
+- Named the package after the class `ValuesWithKeys` instead of the `namedvalues`
+
 ## 1.28
 _2017-09-14_
 - `ValuesWithKeys` and `IValueWithKey` are the new names instead of `NamedValues` and `INamedValue`.
-- Trower
+- Thrower
     - Remove method `throwIfTrue(boolean expression, String message, String... keyValues)`
     - All `throwIfVar[...]`-methods now return the value to check.
 
