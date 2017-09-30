@@ -1,6 +1,5 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
 - Timekeeper
     - Laps are returned in insertion order.
 
