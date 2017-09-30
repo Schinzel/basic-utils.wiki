@@ -2,6 +2,9 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Timekeeper
     - Laps are returned in insertion order.
+- ValuesWithKeys
+    - Can set custom maps to override the default TreeMap with alphabetical sort order. 
+    - `geUsingWildCards` renamed to `getWithWildCards`
 
 ## 1.29
 _2017-09-15_
