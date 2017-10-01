@@ -1,6 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-    - Nothing yet
+- Nothing yet
 
 ## 1.30
 - Timekeeper
