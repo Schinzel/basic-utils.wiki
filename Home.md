@@ -1,8 +1,8 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
 - Str
-    - Renamed methods `pln` -> `writeToSystemOut`
-    - Renamed methods `plnWithPrefix` -> `writeToSystemOutWithPrefix`
+    - Renamed method `pln` -> `writeToSystemOut`
+    - Renamed method `plnWithPrefix` -> `writeToSystemOutWithPrefix`
 
 ## 1.30
 - Timekeeper
