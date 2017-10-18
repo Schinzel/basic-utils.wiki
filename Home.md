@@ -1,5 +1,9 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- Checker 
+    - `is[Not]Empty(List<T>)` -> `is[Not]Empty(Iterable<T>)`
+    - `isEmptyVarArgs` change check from (null or zero length or first element null) to (null or zero length or (length zero and first element null))
+
 - Str
     - Renamed method `pln` -> `writeToSystemOut`
     - Renamed method `plnWithPrefix` -> `writeToSystemOutWithPrefix`
