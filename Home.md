@@ -1,5 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- Nothing yet
 
 ## 1.31
 _2017-10-27_
