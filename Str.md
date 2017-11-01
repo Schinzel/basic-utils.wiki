@@ -12,7 +12,7 @@ System.out.println(sb.toString());
  
  We have:
 ```java
-Str.create().a("A").a(myDouble, 2).a("B").pln();
+Str.create().a("A").a(myDouble, 2).a("B").writeToSystemOut();
 ```
 
 More samples:
