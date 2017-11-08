@@ -4,6 +4,8 @@ Welcome to the basic-utils wiki!
     - `startLap` -> `start`
     - `stopLap` -> `stop`
     - `stopAndStartLap` -> `stopAndStart`
+- Thrower added methods:
+    - `throwIfVarEmpty(List/Map)`
 
 ## 1.31
 _2017-10-27_
