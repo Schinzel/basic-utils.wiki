@@ -1,10 +1,10 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Timekeeper more concise method names:
+- Timekeeper. More concise method names:
     - `startLap` -> `start`
     - `stopLap` -> `stop`
     - `stopAndStartLap` -> `stopAndStart`
-- Thrower added methods:
+- Thrower. Added methods:
     - `throwIfVarEmpty(List/Map)`
 
 ## 1.31
