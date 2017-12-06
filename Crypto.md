@@ -217,6 +217,5 @@ The number of keys per second that one can test is debatable, but the at the end
 See similar calculations 
 [here](https://www.reddit.com/r/theydidthemath/comments/1x50xl/time_and_energy_required_to_bruteforce_a_aes256/)
 and 
-[here](https://bitcoin.stackexchange.com/questions/2847/how-long-would-it-take-a-large-computer-to-crack-a-private-key)
-.
+[here](https://bitcoin.stackexchange.com/questions/2847/how-long-would-it-take-a-large-computer-to-crack-a-private-key).
 
