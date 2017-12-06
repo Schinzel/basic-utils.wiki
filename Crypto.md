@@ -123,21 +123,18 @@ This technique will protect the data, but as the same string hashed twice with t
 
 ```java
 String clearText = "my string";
-IHash hash = new HmacSha512("0123456789abcdef");
+String key = "0123456789abcdef";
+IHash hash = new HmacSha512(key);
 String hashedText1 = hash.hash(clearText);
 String hashedText2 = hash.hash(clearText);
 System.out.println("Hash1: " + hashedText1);
-System.out.println("Hash1 matches: " + hash.matches(clearText, hashedText1));
 System.out.println("Hash2: " + hashedText2);
-System.out.println("Hash2 matches: " + hash.matches(clearText, hashedText2));
 ```
 
 Output:
 ```java
-Hash1: 4b7bb2eacbdf1e4bb2fa09a2cc25c412_f4e462d75b4f16aafd6a5c060820712df71ee18c5ca0891aac0ccfab17b397186d49fb37e7758c64285822dee035be59c6bbe6a099a168463e51a46da9feb9f4
-Hash1 matches: true
-Hash2: fde8aea8d01acf7159d3043ed9118d85_f60ce7414e7ea8f7d67bffb78e86d45110994575c6028ad7a71dbd0190a3f5a240584397e95a15262f69282c12f3a73d30117f9e7af531026485aa4c0998ad65
-Hash2 matches: true
+Hash1: 5b05cf94fe5e45d0fcdb834693882a9c76dd20db01af5d7d4dc2ec630db4805d11147b2e61f0256be4f8938630a67bfdf1fc9dc027d7da5e0498f0d7fcf398dd
+Hash2: 5b05cf94fe5e45d0fcdb834693882a9c76dd20db01af5d7d4dc2ec630db4805d11147b2e61f0256be4f8938630a67bfdf1fc9dc027d7da5e0498f0d7fcf398dd
 ```
 
 
