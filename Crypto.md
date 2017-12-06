@@ -13,7 +13,7 @@ This library offers three types of protection:
 
 
 #### Audience
-The intended audience of this library want to protect their data but do not know little to nothing about cryptography. 
+The intended audience of this library want to protect their data but know little to nothing about cryptography. 
 If you know why a salt is mandatory in a hash, why SHA2 is a poor choice to protect passwords and what an init vector in AES is, 
 use a library like [Sodium](https://download.libsodium.org/doc/) instead. 
 If you do not know these things, this library might be for you. 
