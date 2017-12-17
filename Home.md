@@ -1,5 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- Upgraded dependencies.
 - Timekeeper. More concise method names:
     - `startLap` -> `start`
     - `stopLap` -> `stop`
