@@ -2,6 +2,8 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Upgraded dependencies.
 - Reinstated EmptyObjects
+- Cache
+    - Added method `getValues` 
 - Timekeeper. More concise method names:
     - `startLap` -> `start`
     - `stopLap` -> `stop`
