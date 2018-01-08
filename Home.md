@@ -1,6 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Upgraded dependencies.
+- Upgraded dependencies
 - Reinstated EmptyObjects
 - Cache
     - Added method `getValues` 
