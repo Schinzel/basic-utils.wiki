@@ -9,6 +9,7 @@ Welcome to the basic-utils wiki!
 - Thrower
     - Added method: `throwIfVarEmpty(List/Map)`
     - Moved to package `thrower`
+    - Methods that returned argument value now returns a Thrower instance to allow chaining
 
 ## 1.31
 _2017-10-27_
