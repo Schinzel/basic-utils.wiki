@@ -1,5 +1,6 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- FileReader and FileWriter classes added. For reading from and writing to files.
 - Upgraded dependencies
 - Reinstated EmptyObjects
 - Cache
@@ -29,7 +30,7 @@ _2017-10-01_
     - Laps are returned in insertion order.
 - ValuesWithKeys
     - Can set custom maps to override the default TreeMap with alphabetical sort order. 
-    - `geUsingWildCards` renamed to `getWithWildCards`
+    - `getUsingWildCards` renamed to `getWithWildCards`
 
 ## 1.29
 _2017-09-15_
