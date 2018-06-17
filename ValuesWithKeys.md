@@ -1,7 +1,7 @@
 A collection that stores values and the values know their keys.
  
 The problems ValuesWithKeys aim to solve:
-- If the values stored in a map ...
+- If the values stored in a traditional map ...
     - ... know the key used to store them, then the data is stored in two places which is a notorious source of bugs.
     - ... do not know the key used to store them, then the code can be more difficult than necessary to debug.
 - The adding value to and reading values from a map has a lot of boilerplate code. 
