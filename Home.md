@@ -1,6 +1,9 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- FileReader, FileWriter and ResourceReader classes added. For reading from and writing to files.
+- New utility classes for intuitive concise file operations:
+    - FileReader
+    - FileWriter
+    - ResourceReader
 - Upgraded dependencies
 - Reinstated EmptyObjects
 - Cache
