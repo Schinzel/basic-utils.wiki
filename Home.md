@@ -1,5 +1,9 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+- Nothing yet
+
+## 1.32
+_2018-06-22_
 - New utility classes for intuitive concise file operations:
     - FileReader
     - FileWriter
