@@ -3,7 +3,7 @@ Write a file and then read it.
 String fileName = "../../my_file.txt";
 FileWriter.tempFileWriter()
   .fileName(fileName)
-  .stringToWrite("gibbon")
+  .content("gibbon")
   .write();
 FileReader
   .read(fileName)
