@@ -1,6 +1,10 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
-- Nothing yet
+- Str
+    - `getString` -> `asString`
+    - `castToUtf8Bytes` -> `asUtf8Bytes`
+    - `castToInt` -> `asInt`
+    - `castToLong` -> `asLong`
 
 ## 1.32
 _2018-06-22_
