@@ -106,9 +106,10 @@ Hash2 matches: true
 All this library does is a very thin wrapping of the excellent library [jBCrypt](http://www.mindrot.org/projects/jBCrypt/)
 
 
-## 3 How to protect Personally identifiable information (PII)
+## 3 How to protect searchable Personally identifiable information (PII)
 For example cell phone numbers, email addresses, names, physical address and so on. 
-This is important to protect as if you have a data breach your data can be matched with 
+If you know that is not a requirement to make the data searchable not or in the future, then encrypt the data as described in how to protect sensitive data.
+PII is important to protect as if you have a data breach your data can be matched with 
 a previous data leak on for example email address or phone number where the passwords have been 
 cracked. And people have a tendency to reuse their passwords. 
 
