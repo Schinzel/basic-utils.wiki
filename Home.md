@@ -1,10 +1,16 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+
+## 1.33
+_2018-08-07_
 - Str
     - `getString` -> `asString`
     - `castToUtf8Bytes` -> `asUtf8Bytes`
     - `castToInt` -> `asInt`
     - `castToLong` -> `asLong`
+- Thrower
+    - Reinstated: All `throwIfVar[...]`-methods now return the value to check.
+    - New method: `createInstance`. Creates instance that allows chaining of methods. 
 
 ## 1.32
 _2018-06-22_
