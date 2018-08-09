@@ -2,6 +2,11 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Nothing yet
 
+## 1.34
+_2018-08-09_
+- Str
+    - New method: `throwRuntime`. Throws the string held as a runtime exception.
+
 ## 1.33
 _2018-08-07_
 - Str
