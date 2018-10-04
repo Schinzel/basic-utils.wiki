@@ -4,7 +4,7 @@ Welcome to the basic-utils wiki!
 
 ## 1.35
 _2018-10-04_
-- New interface `IName.name()` and new method `ConfigVar.getValue(IName)`. The purpose of this interface is to let enums implement the interface as to get less verbose code when working with enums and ConfigVars. As enums have a method `name()`, no code has to be added to an enum to extend the interface.
+- New interface `IName.getMyName()` and new method `ConfigVar.getValue(IName)`. The purpose of this interface is to let enums implement the interface as to get less verbose code when working with enums and ConfigVars.
 - Removed Codacy as the code coverage broke again. 
 
 ## 1.34
