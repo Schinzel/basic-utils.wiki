@@ -2,6 +2,16 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 - Nothing yet 
 
+## 1.36
+_2019-03-06_
+- ICipher
+    - New method: encrypt(byte[])
+    - New method: decryptToByteArray(byte[])
+- CipherLibrary
+    - New method: encrypt(int, byte[])
+    - New method: decryptToByteArray(byte[])
+
+
 ## 1.35
 _2018-10-04_
 - New interface `IName.getMyName()` and new method `ConfigVar.getValue(IName)`. The purpose of this interface is to let enums implement the interface as to get less verbose code when working with enums and ConfigVars.
