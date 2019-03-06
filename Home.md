@@ -5,11 +5,11 @@ Welcome to the basic-utils wiki!
 ## 1.36
 _2019-03-06_
 - ICipher
-    - New method: encrypt(byte[])
-    - New method: decryptToByteArray(byte[])
+    - New method: `encrypt(byte[])`
+    - New method: `decryptToByteArray(byte[])`
 - CipherLibrary
-    - New method: encrypt(int, byte[])
-    - New method: decryptToByteArray(byte[])
+    - New method: `encrypt(int, byte[])`
+    - New method: `decryptToByteArray(byte[])`
 
 
 ## 1.35
