@@ -1,5 +1,9 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
+Nothing yet
+
+## 1.37
+_2019-04-09_
 - Crypto moved to its own [repo](https://github.com/Schinzel/crypto)  
 
 ## 1.36
