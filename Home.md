@@ -1,6 +1,11 @@
 Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
+
+## 1.39
+_2020-01-03_
+- Upgraded dependencies  
+
 ## 1.38
 _2019-07-24_
 - Upgraded dependencies  
