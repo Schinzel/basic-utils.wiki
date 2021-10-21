@@ -2,7 +2,7 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
 
-## 1.42
+## 1.4.2
 _2021-10-21_
 - Upgraded dependencies  
 
