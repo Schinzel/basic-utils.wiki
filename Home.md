@@ -2,6 +2,10 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
 
+## 1.42
+_2021-10-21_
+- Upgraded dependencies  
+
 ## 1.41
 _2020-11-19_
 - New method `Thrower.throwIfNotMatchesRegex`
