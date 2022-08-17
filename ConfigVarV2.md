@@ -1,3 +1,7 @@
+The purpose of this class is to return config variables.
+
+The class tries to find the requested configuration variable among the readers added to it, in the order the readers where added.
+
 ```java
 ConfigVarV2 configVar = ConfigVarV2.builder()
 	// Add a property file reader
