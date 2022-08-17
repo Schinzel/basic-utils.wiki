@@ -1,7 +1,7 @@
 ```java
 ConfigVarV2 configVar = ConfigVarV2.builder()
 	// Add a property file reader
-	.configVarReader(new PropertyFileConfigVarReader("src/main/resources/io/schinzel/samples/sample_properties.txt"))
+	.configVarReader(new PropertyFileConfigVarReader("properties.txt"))
 	// Add a reader that reads from environment variables
 	.configVarReader(new EnvironmentConfigVarReader())
 	.build();
