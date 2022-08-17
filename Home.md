@@ -2,6 +2,11 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
 
+## 1.5.0
+_2022-08-17_
+- `ConfigVarV2` added. `ConfigVar` tries to find a configuration variable first among enironment variables, then in a properties file.
+`ConfigVarV2` supports a dynamic set of configuration variable readers.  
+
 ## 1.4.3
 _2022-06-01_
 - Upgraded dependencies  
