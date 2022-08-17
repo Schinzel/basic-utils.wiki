@@ -5,7 +5,7 @@ Nothing yet
 ## 1.5.0
 _2022-08-17_
 - `ConfigVarV2` added. `ConfigVar` tries to find a configuration variable first among enironment variables, then in a properties file.
-`ConfigVarV2` supports a dynamic set of configuration variable readers.  
+`ConfigVarV2` supports a dynamic set of configuration variable readers. Out of the box three readers exists: `EnvironmentConfigVarReader`, `PropertyFileConfigVarReader` and `HttpConfigVarReader`.
 
 ## 1.4.3
 _2022-06-01_
