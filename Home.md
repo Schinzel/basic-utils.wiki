@@ -2,7 +2,7 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
 
-## 1.5.2
+## 1.5.3
 _2022-08-30_
 - `EnvironmentVariables` added.
 `EnvironmentVariables` supports a dynamic set of environment variable readers. Out of the box three readers exist: `SystemEnvVarReader`, `PropertyFileEnvVarReader` and `HttpEnvVarReader`.
