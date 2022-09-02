@@ -2,6 +2,10 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
 
+## 1.5.4
+_2022-09-02_
+- `Thrower` now supports validation of longs
+
 ## 1.5.3
 _2022-08-30_
 - `EnvironmentVariables` added.
