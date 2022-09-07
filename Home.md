@@ -3,7 +3,7 @@ Welcome to the basic-utils wiki!
 Nothing yet
 
 ## 1.5.5
-_2022-09-02_
+_2022-09-07_
 - `Thrower` now supports validation of longs
 
 ## 1.5.3
