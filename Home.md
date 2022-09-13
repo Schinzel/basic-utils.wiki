@@ -2,7 +2,7 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
 
-## 1.5.6
+## 1.5.7
 _2022-09-13_
 - `PropertyFileEnvVarReader.getValue` now supports `IName` as argument
 - Upgraded dependencies  
