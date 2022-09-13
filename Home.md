@@ -2,6 +2,11 @@ Welcome to the basic-utils wiki!
 ## Features added for next release
 Nothing yet
 
+## 1.5.6
+_2022-09-13_
+- `PropertyFileEnvVarReader.getValue` now supports `IName` as argument
+- Upgraded dependencies  
+
 ## 1.5.5
 _2022-09-07_
 - `Thrower` now supports validation of longs
