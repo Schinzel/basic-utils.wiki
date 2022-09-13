@@ -4,7 +4,6 @@ Nothing yet
 
 ## 1.5.7
 _2022-09-13_
-- `PropertyFileEnvVarReader.getValue` now supports `IName` as argument
 - Upgraded dependencies  
 
 ## 1.5.5
