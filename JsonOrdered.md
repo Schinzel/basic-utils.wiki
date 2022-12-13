@@ -1,4 +1,4 @@
-JSON but in a predictable order.
+JSON but in the insert order is maintained. 
 
 The code is originally from the json.org and all credit goes to the original authors. [GitHub JSON-java](https://github.com/stleary/JSON-java)
 
