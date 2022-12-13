@@ -3,6 +3,7 @@ Welcome to the basic-utils wiki!
 ## 1.6.0
 _2022-12-13_
 - Added `JsonOrdered`
+- Upgraded dependencies  
 
 ## 1.5.7
 _2022-09-13_
