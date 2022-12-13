@@ -1,5 +1,9 @@
 Welcome to the basic-utils wiki!
 
+## 1.6.1
+_2022-12-13_
+- Added `State` uses `JsonOrdered` instead of `JSONObject`. Thus the returned json is in insert order.
+
 ## 1.6.0
 _2022-12-13_
 - Added `JsonOrdered`
