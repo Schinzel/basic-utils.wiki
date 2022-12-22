@@ -1,5 +1,10 @@
 Welcome to the basic-utils wiki!
 
+## 1.6.2
+_2022-12-22_
+- Upgraded dependencies
+- Fixed maven warnings
+
 ## 1.6.1
 _2022-12-13_
 - Added `State` uses `JsonOrdered` instead of `JSONObject`. Thus the returned json is in insert order.
