@@ -4,6 +4,7 @@ Welcome to the basic-utils wiki!
 _2022-12-22_
 - Upgraded dependencies
 - Fixed maven warnings
+- Changed three existing dependencies to be test dependencies
 
 ## 1.6.1
 _2022-12-13_
