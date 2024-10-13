@@ -1,5 +1,9 @@
 Welcome to the basic-utils wiki!
 
+## 1.6.4
+_2024-10-13_
+- Upgraded dependencies
+
 ## 1.6.3
 _2023-03-08_
 - Upgraded dependencies
